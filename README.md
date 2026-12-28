@@ -2,7 +2,7 @@
 
 Extensão do GNOME que coloca o caranguejo do Claude Code ao lado do relógio, mostrando o status das sessões e avisando quando uma termina.
 
-![Caranguejo em cada estado: parado, trabalhando, terminou, precisa de você e erro](docs/previa.png)
+![Caranguejo em cada estado: parado, trabalhando, terminou, brincando, precisa de você e erro](docs/previa.png)
 
 **Stack:** GJS (GNOME Shell 46) · Cairo · Python 3 · hooks do Claude Code. Sem dependências externas.
 
@@ -14,12 +14,14 @@ Extensão do GNOME que coloca o caranguejo do Claude Code ao lado do relógio, m
 | --- | --- | --- |
 | **Parado** | pisca de vez em quando | nenhuma |
 | **Trabalhando** | anda mexendo as pernas | amarela |
-| **Terminou** | braços para cima | azul, até você clicar nele |
+| **Terminou** | braços para cima e, depois de alguns segundos, brinca com uma bola de praia | azul, até você clicar nele |
 | **Precisa de você** | acena com um braço | vermelha |
 | **Erro** | braços caídos | nenhuma |
 
+- Ao entrar na sessão do computador, ele acena e dá as boas-vindas.
 - Clicar no caranguejo lista cada projeto aberto e o status dele.
 - Uma notificação aparece embaixo do relógio quando uma sessão termina, dá erro ou espera sua resposta.
+- A notificação resume o que foi feito ou o que está sendo pedido. Clicar nela abre o terminal daquela sessão, já na aba certa no GNOME Terminal; em outros programas, traz a janela para a frente.
 
 ## Como instalar
 
