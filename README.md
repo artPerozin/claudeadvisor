@@ -1,4 +1,6 @@
-# Caranguejo do Claude ao lado do relógio
+# Claude Advisor
+
+O caranguejo do Claude Code ao lado do relógio do GNOME.
 
 Extensão do GNOME 46 que mostra o estado das sessões do Claude Code e avisa quando uma termina.
 

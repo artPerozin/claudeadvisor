@@ -1,6 +1,6 @@
 {
   "uuid": "claude-rosto@local",
-  "name": "Claude ao lado do relógio",
+  "name": "Claude Advisor",
   "description": "Mostra o estado das sessões do Claude Code.",
   "shell-version": ["46"]
 }
