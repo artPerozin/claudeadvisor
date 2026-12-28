@@ -1,0 +1,8 @@
+.claude-painel { min-width: 240px; spacing: 10px; padding: 12px 18px; }
+.claude-status { font-weight: bold; font-size: 1.1em; }
+.claude-linha { spacing: 10px; }
+.claude-suave { font-size: 0.9em; color: rgba(255,255,255,0.7); }
+.claude-bolinha { width: 9px; height: 9px; border-radius: 9px; background-color: rgba(255,255,255,0.3); }
+.claude-bolinha.trabalhando { background-color: #facc2e; }
+.claude-bolinha.terminou { background-color: #4099ff; }
+.claude-bolinha.precisa, .claude-bolinha.erro { background-color: #f24545; }
